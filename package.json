@@ -1,0 +1,48 @@
+{
+  "name": "@jameskruck/claude-subagents",
+  "version": "2.2.2",
+  "description": "Claude Code subagents for educational course development - accessibility, pedagogy, assessment, and UDL support",
+  "main": "cli.js",
+  "bin": {
+    "claude-subagents": "./cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "claude-code",
+    "subagents",
+    "accessibility",
+    "wcag",
+    "education",
+    "course-development",
+    "widget-testing",
+    "branding",
+    "udl",
+    "rubrics",
+    "assessment",
+    "pedagogy",
+    "ai-assessment",
+    "quality-matters",
+    "inclusive-teaching"
+  ],
+  "author": "James Kruck",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "cli.js",
+    "accessibility-auditor.md",
+    "widget-tester.md",
+    "branding-checker.md",
+    "rubric-generator.md",
+    "student-journey-simulator.md",
+    "consistency-checker.md",
+    "udl-content-generator.md",
+    "assessment-designer.md",
+    "assessment-knowledge/**/*.md",
+    "README.md",
+    "INSTALL-GUIDE.md"
+  ]
+}

@@ -1,16 +1,32 @@
-# Claude Code Subagents
+# ⚠️ This Repository Has Been Consolidated
+
+**This repository is deprecated. Please use [education-toolkit](https://github.com/jameskruck/education-toolkit) instead.**
+
+See [DEPRECATION-NOTICE.md](DEPRECATION-NOTICE.md) for full details and migration instructions.
+
+---
+
+# Claude Code Subagents (Deprecated)
 
 **Native Claude Code Subagents** - No API keys required! Uses your Claude Code subscription.
+
+> **⚠️ NOTICE**: This NPM package will remain functional but is no longer actively maintained. All new features and updates are in [education-toolkit](https://github.com/jameskruck/education-toolkit).
 
 ## What Are Subagents?
 
 Subagents are specialized AI assistants that work **inside Claude Code**. Unlike MCP servers (which require API keys and cost money), subagents use your Claude Code subscription at no additional cost.
 
-## Quick Start
+## Quick Start (Deprecated - Use education-toolkit instead)
 
 ```bash
-# Install all subagents
+# Install all subagents (still works, but not recommended)
 npx @jameskruck/claude-subagents --agent=all
+```
+
+**Recommended Alternative:**
+```bash
+/plugin marketplace add jameskruck/education-toolkit
+/plugin install education-toolkit
 ```
 
 Then restart Claude Code and start using with natural language!
